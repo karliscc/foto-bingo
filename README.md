@@ -1,0 +1,2 @@
+# foto-bingo
+Foto viktorīna
