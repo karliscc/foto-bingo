@@ -1,0 +1,8 @@
+config.php
+config_secret/
+gal_bingo/*
+!gal_bingo/.gitkeep
+test_models.php
+.DS_Store
+Thumbs.db
+.idea/
